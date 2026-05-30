@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anxiety Support Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌸 Anxiety Support Assistant</h1>
+
+    <p class="subtitle">
+        A calm and supportive space for anxious feelings.
+    </p>
+
+    <div id="chatbox">
+
+        <div class="bot-message">
+            Hello 🌿<br><br>
+            I am here to support you.<br>
+            Tell me how you are feeling.
+        </div>
+
+    </div>
+
+    <div class="quick-buttons">
+
+    <button onclick="quickReply('nervous')">
+        Nervous
+    </button>
+
+    <button onclick="quickReply('overwhelmed')">
+        Overwhelmed
+    </button>
+
+    <button onclick="quickReply('panic attack')">
+        Panic
+    </button>
+
+    <button onclick="quickReply('stressed')">
+        Stress
+    </button>
+
+</div>
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Type your feelings here..."
+        >
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+
+    </div>
+
+    <div class="disclaimer">
+
+        Disclaimer:<br>
+        This assistant is not a medical professional.<br>
+        Please seek professional help if symptoms persist.
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
